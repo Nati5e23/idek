@@ -1,0 +1,57 @@
+/* REQUIRED: Hexadecimal Colors */
+body {
+    background-color: #0D0D0D; 
+    color: #C9BFAF;         
+    /* REQUIRED: Custom Font (Update this to your chosen font name) */
+    font-family: 'Grenze Gotisch', serif; 
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+header h1 {
+    color: #7A2A2A;          
+    text-align: center;
+    font-size: 3rem;
+    border-bottom: 2px solid #253B59; 
+}
+
+/* REQUIRED: Text next to image using display property */
+.flex-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 40px;
+    flex-wrap: wrap; 
+}
+
+.image-box img {
+    max-width: 400px;
+    border: 3px solid #1D5C63;
+    filter: grayscale(50%) contrast(120%); 
+}
+
+/* REQUIRED: Caption styled differently using a class */
+.special-caption {
+    font-family: Arial, sans-serif; 
+    font-style: italic;
+    color: #7D4F69;          
+    margin-top: 8px;
+    text-align: center;
+}
+
+.text-content {
+    flex: 1;
+    min-width: 300px;
+}
+
+h2 {
+    color: #4B3D5B;           
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 0.8rem;
+    color: #4b5a6a;          
+}
